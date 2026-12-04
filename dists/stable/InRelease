@@ -9,25 +9,25 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: GompeiVision APT repository hosted on GitHub Pages
-Date: Mon, 20 Oct 2025 17:35:05 +0000
+Date: Fri, 04 Dec 2026 00:03:08 +0000
 MD5Sum:
- 902c97cb84cd5fee7664bedd1724b481             1010 main/binary-amd64/Packages
- 17962cf2c28f3df338267662eae5091b              586 main/binary-amd64/Packages.gz
- b7b207a1b73c6c33bd6d452e08d60c2f         53783468 main/binary-amd64/GompeiVision-1.0.3-amd64.deb
- 23918b1cf2e8585bcfa87a7db79b44c2             1041 main/binary-arm64/Packages
- 1c860e4045f239604f65683e739b6eb6         36245492 main/binary-arm64/GompeiVision-1.0.3-arm64.deb
- 7dea4c8e25195cd4963574793cd4fe3a              599 main/binary-arm64/Packages.gz
+ 2e94646dc1f9398ca1a20d7dafd51804         50564496 main/binary-amd64/GompeiVision-1.0.3-amd64.deb
+ 9a0eeb10fbee867f925093db86b4c5aa              585 main/binary-amd64/Packages.gz
+ dba55da652e03ddcc619691809d71ce8             1000 main/binary-amd64/Packages
+ 343e029ca7d5345013ac7454677ea687              584 main/binary-arm64/Packages.gz
+ 7df7c3973f4b68bdd5bdd8db46ee5028         31930610 main/binary-arm64/GompeiVision-1.0.3-arm64.deb
+ 36a7c4e69647d64018ab6e5e536c1865             1001 main/binary-arm64/Packages
 SHA256:
- c3e7c430b2cfed8316832e5a384a0239d347b877e1e6f28e7be2fe9b150b77a4             1010 main/binary-amd64/Packages
- 41d96d3bf737eec62b56171574981a936eeff508a0d88095f5f0d10ce2d38aaa              586 main/binary-amd64/Packages.gz
- c1a990b070d20626db07298c8e75d115b278242cc60aa7943358318d82981f98         53783468 main/binary-amd64/GompeiVision-1.0.3-amd64.deb
- c6cb0de86d99ac405f52d8ec0efae2772788010644feb2612d9ce03d937870f1             1041 main/binary-arm64/Packages
- 6712888742d81770f29f61d9ed8896eccdf1796efd05ba5d57cfd6405ffa5ba1         36245492 main/binary-arm64/GompeiVision-1.0.3-arm64.deb
- f98326fba04dcdf5087b95cb4d8d7a581e1e0c1bf17a25e621e971611b6174a6              599 main/binary-arm64/Packages.gz
+ e73269e43066b69b4cd92e4d5cfdd5d1469afe400d0e8cf06e2cc0f435af06a0         50564496 main/binary-amd64/GompeiVision-1.0.3-amd64.deb
+ c24a7cd59963edbf570de909aa5d8c38e71afbd81379bbf494fcabb7f98b77fb              585 main/binary-amd64/Packages.gz
+ 347de1886c506d4f02733812cadbb169d41cffc830f3660d0ddf12162dda047c             1000 main/binary-amd64/Packages
+ 0606103acb48bd8af2b4f459ba0c244cdd832e65802addeb40e7eb15687bd13e              584 main/binary-arm64/Packages.gz
+ c72d85dcf67ea25521f6cb59aeca073b5f3e4fab71d61dfcf73d71fc8fb017ae         31930610 main/binary-arm64/GompeiVision-1.0.3-arm64.deb
+ cb1cebac33dd6a8166f41f159a4629bbb7cdee164dd84e9acb4213d71d336226             1001 main/binary-arm64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQSS9Hd9/r77GRd1WMvTB8WkIW1eeAUCaPZyyQAKCRDTB8WkIW1e
-eJLAAQDCnjUoL8QPTp6G7uYPa8U0ZC/dCrNXTuMXpPrpDeyGJAEAsmGLHwrmr6pr
-ntyBWMXoQ7bWBLYzsutzmE/2cPXcAAc=
-=5pd0
+iHUEARYIAB0WIQSS9Hd9/r77GRd1WMvTB8WkIW1eeAUCaxIDPAAKCRDTB8WkIW1e
+eHnTAP0WW0h7V2bCy0jRRDsu8VSYU5IgX3i5dyP/To1IU06jXAEA/HPwrE3Vq658
+PT1VtMdmq47VWNE+bo2+I72B3zNQ5gA=
+=VXQ+
 -----END PGP SIGNATURE-----
